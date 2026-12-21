@@ -1,0 +1,7 @@
+{
+  "name": "openGym",
+  "short_name": "openGym Tracker",
+  "description": "Workout tracker, gym routines, strength progress and body weight logs",
+  "category": "Other",
+  "image": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/outline/barbell.svg"
+}
