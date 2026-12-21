@@ -9,7 +9,7 @@
       },
       "build": {},
       "deploy": {
-        "startCommand": "/bin/sh -c 'export RESOLVER=$(grep \"^nameserver \" /etc/resolv.conf | head -1 | cut -d\" \" -f2); exec /docker-entrypoint.sh nginx -g \"daemon off;\"'",
+        "startCommand": null,
         "healthcheckPath": "/api/health",
         "restartPolicyType": "ON_FAILURE",
         "restartPolicyMaxRetries": 10
@@ -37,6 +37,11 @@
         "PORT": {
           "defaultValue": "3000",
           "description": "Upstream API port. Leave at 3000.",
+          "isOptional": false
+        },
+        "RESOLVER": {
+          "defaultValue": "[fd12::10]",
+          "description": "Railway private DNS server for API discovery. Keep the brackets.",
           "isOptional": false
         }
       }
