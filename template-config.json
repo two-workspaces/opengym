@@ -17,8 +17,8 @@
       "volumeMounts": {},
       "networking": {
         "serviceDomains": {
-          "<hasDomain>:8080": {
-            "port": 8080
+          "<hasDomain>:3000": {
+            "port": 3000
           }
         },
         "tcpProxies": {}
@@ -30,7 +30,7 @@
           "isOptional": false
         },
         "NGINX_PORT": {
-          "defaultValue": "8080",
+          "defaultValue": "3000",
           "description": "Web port.",
           "isOptional": false
         },
